@@ -1,0 +1,13 @@
+@media(max-width:960px){
+.burger{display:grid;place-content:center;gap:7px;width:44px;height:44px;background:0;border:0;cursor:pointer}.burger i{width:22px;height:2px;background:#fff;transition:.3s}
+.open .burger i:first-child{transform:translateY(4.5px) rotate(45deg)}.open .burger i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.bar .logo{margin-right:auto}
+#nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#07111f;padding:10px 20px 24px;border-bottom:1px solid var(--line);visibility:hidden;opacity:0;translate:0 -10px;transition:.3s}
+#nav a{padding:14px 0;font-size:1.1rem}.open #nav{visibility:visible;opacity:1;translate:0}
+.grid,.about,.faq{grid-template-columns:1fr}.cards,.trust,.process,.foot{grid-template-columns:1fr 1fr}.trust .gold{grid-column:1/-1}.process{row-gap:32px}
+}
+@media(max-width:600px){
+.bar .small{display:none}.cards,.bento,.process,.foot{grid-template-columns:1fr}.bento div:first-child{grid-row:auto;min-height:240px}
+.actions .btn{width:100%}.options{grid-template-columns:1fr 1fr}.large span{min-height:120px}
+dl div{grid-template-columns:1fr auto}dt{grid-column:1/-1}.controls .btn{flex:1}
+}
