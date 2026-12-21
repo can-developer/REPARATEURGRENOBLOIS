@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Site statique en HTML, CSS et JavaScript : aucune compilation n'est nécessaire.
+# La commande vide remplace la commande « hugo » enregistrée dans les réglages Netlify,
+# et les fichiers sont publiés directement depuis la racine du dépôt.
+[build]
+  command = ""
+  publish = "."
